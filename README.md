@@ -7,7 +7,7 @@ I build complete web applications — from backend services and database archite
 
 My primary stack is **Go, Python, TypeScript, React, Next.js, PostgreSQL and Redis**. I have experience shipping product features, database migrations, authentication flows and UI systems, both independently and within engineering teams.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/https://www.linkedin.com/in/ishaksacirbey/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishaksacirbey/)
 [![Email](https://img.shields.io/badge/Email-181717?style=for-the-badge&logo=gmail&logoColor=white)](mailto:i.sacirbey@gmail.com)
 
 ---
