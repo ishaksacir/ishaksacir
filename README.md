@@ -1,51 +1,88 @@
-Hi, I'm Ishak 👋
 
-Full-Stack Software Developer · Sarajevo, Bosnia and Herzegovina
+# Hi, I'm Ishak 👋
 
-I build complete web applications: backend services, databases, frontends, and the automation tools around them. My main stack is Go, Python, TypeScript, React/Next.js, PostgreSQL and Redis. I've shipped product features, database migrations, authentication flows and UI systems, both on teams and on my own.
+**Full-Stack Software Developer** · Sarajevo, Bosnia and Herzegovina
 
-LinkedIn Email
+I build complete web applications — from backend services and database architecture to frontend interfaces and the automation tools that connect them.
 
-🛠 Tech Stack
+My primary stack is **Go, Python, TypeScript, React, Next.js, PostgreSQL and Redis**. I have experience shipping product features, database migrations, authentication flows and UI systems, both independently and within engineering teams.
 
-Languages Show Image Show Image Show Image Show Image Show Image Show Image Show Image
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
+[![Email](https://img.shields.io/badge/Email-181717?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
-Frontend Show Image Show Image Show Image Show Image Show Image Show Image
+---
 
-Backend & Data Show Image Show Image Show Image Show Image Show Image Show Image Show Image
+## Tech Stack
 
-Infra & Tooling Show Image Show Image Show Image Show Image Show Image Show Image Show Image
+**Languages**
 
-🚀 Production & Client Work
-Ghost: Vacation-Rental Management Platform
+![Languages](https://skillicons.dev/icons?i=go,py,ts,swift&theme=dark)
 
-Go chi pgx PostgreSQL Redis React 19 React Query Zustand Tailwind v4 Docker k3s/Helm
+**Frontend**
 
-A platform with separate roles for hosts, guests, service providers and admins. I'm a full-stack developer on it, working with a senior engineer.
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark)
 
-Led the "Ghost Soft" UI redesign of the public site and portal, including a shared theme package with dark mode
-Built features across the Go API and React frontend: Airbnb / Booking.com / VRBO calendar sync, request-to-book, live messaging, QR + PIN guest access, admin review tools and host analytics
-Hardened authentication with password reset, email confirmation, sign-out everywhere and per-account rate limits. Also added render tests, fixed CI and resolved accessibility issues from QA
-Dalga Design: Editorial & Commission Platform
+**Backend & Data**
 
-React Vite Express 5 PostgreSQL EmailJS
+![Backend](https://skillicons.dev/icons?i=fastapi,flask,express,postgres,redis&theme=dark)
 
-A bilingual (Bosnian/English) editorial site for a fashion atelier.
+**Infrastructure & Tooling**
 
-Express 5 + PostgreSQL catalogue API (schema, migrations, seed data) and an admin panel with signed HttpOnly cookie auth, login throttling and image uploads
-Commission workflow: clients tag catalogue pieces and send a custom HTML inquiry email with photos of those pieces
-Instagram news feed fetched at build time and converted to WebP, so the API token never reaches the browser
-⚙️ Engineering & Automation Projects
-Project	Description	Stack
-Lead Engine	Outreach platform where a person approves each email before it goes out. CSV import, AI-assisted drafting, PDF attachments for each business, and webhook-driven follow-ups that handle replies and opt-outs	FastAPI, PostgreSQL, Alembic, Celery, Redis, Next.js, Resend
-Moodle Study Synthesizer	Pulls lecture material from six Moodle courses and generates structured study guides with Gemini	Python, Selenium, pdfplumber, Gemini API
-Feature DNA	Native macOS developer tool that inspects screen interactions to identify UI patterns and animation techniques	Swift 6, SwiftUI, AppKit
-MUNDA & MalLAB	Exploration of malware classification on EMBER2024 (LightGBM, MalConv2) and a React frontend prototype	Python, Flask, LightGBM, React
-🎓 Education
-B.Sc. Data Science and Artificial Intelligence: Faculty of Electrical Engineering, University of Sarajevo (2025 – present)
-Software Engineering and Management: Graz University of Technology (2023 – 2025)
-🌍 Languages
+![Infrastructure](https://skillicons.dev/icons?i=docker,kubernetes&theme=dark)
 
-Bosnian (native) · English (fluent) · German (B1.2)
+---
 
-<sub>Outside of code: rafting guide on the Una River for 5+ summers 🌊</sub>
+## Production & Client Work
+
+### Ghost — Vacation-Rental Management Platform
+
+`Go` `chi` `pgx` `PostgreSQL` `Redis` `React 19` `React Query` `Zustand` `Tailwind CSS v4` `Docker` `k3s` `Helm`
+
+A multi-role vacation-rental management platform serving hosts, guests, service providers and administrators. I contribute as a full-stack developer alongside a senior engineer.
+
+- Led the **Ghost Soft** redesign of the public website and portal, including a shared theme package with native dark mode.
+- Implemented features across the Go API and React frontend: Airbnb, Booking.com and VRBO calendar synchronization, request-to-book workflows, live messaging, QR and PIN guest access, admin review tools and host analytics.
+- Hardened authentication through password resets, email confirmation, global session revocation and per-account rate limiting.
+- Added render tests, resolved CI issues and addressed accessibility findings from QA.
+
+### Dalga Design — Editorial & Commission Platform
+
+`React` `Vite` `Express 5` `PostgreSQL` `EmailJS`
+
+A bilingual (Bosnian/English) editorial and custom-commission platform for a fashion atelier.
+
+- Built an **Express 5 and PostgreSQL catalogue API**, including database schema, migrations and seed data.
+- Developed an administration panel with signed HttpOnly cookie authentication, login throttling and image uploads.
+- Implemented a commission workflow allowing clients to select catalogue pieces and submit custom HTML inquiries with product photos.
+- Integrated a build-time Instagram feed with WebP image conversion, keeping the API token out of the client application.
+
+---
+
+## Engineering & Automation Projects
+
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| **Lead Engine** | Human-in-the-loop outreach platform with CSV import, AI-assisted drafting, per-business PDF attachments and webhook-driven follow-ups that handle replies and opt-outs. | FastAPI, PostgreSQL, Alembic, Celery, Redis, Next.js, Resend |
+| **Moodle Study Synthesizer** | Automated pipeline that extracts lecture materials from six Moodle courses and generates structured study guides using Gemini. | Python, Selenium, pdfplumber, Gemini API |
+| **Feature DNA** | Native macOS developer tool that inspects screen interactions to identify UI patterns and animation techniques. | Swift 6, SwiftUI, AppKit |
+| **MUNDA & MalLAB** | Malware classification exploration using the EMBER2024 dataset, LightGBM and MalConv2, with a React frontend prototype. | Python, Flask, LightGBM, React |
+
+---
+
+## Education
+
+**B.Sc. Data Science and Artificial Intelligence**  
+Faculty of Electrical Engineering, University of Sarajevo  
+`2025 — Present`
+
+**Software Engineering and Management**  
+Graz University of Technology  
+`2023 — 2025`
+
+## Languages
+
+**Bosnian** — Native · **English** — Fluent · **German** — B1.2
+
+---
+
+<sub>Outside of code: rafting guide on the Una River for 5+ summers. 🌊</sub>
